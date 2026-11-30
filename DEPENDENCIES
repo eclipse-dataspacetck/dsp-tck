@@ -20,8 +20,8 @@ maven/mavencentral/commons-codec/commons-codec/1.15, Apache-2.0 AND BSD-3-Clause
 maven/mavencentral/commons-collections/commons-collections/3.2.2, Apache-2.0, approved, #15185
 maven/mavencentral/info.picocli/picocli/4.7.7, Apache-2.0, approved, #4365
 maven/mavencentral/jakarta.json/jakarta.json-api/2.1.3, EPL-2.0 OR GPL-2.0-only WITH Classpath-exception-2.0, approved, #7907
-maven/mavencentral/net.bytebuddy/byte-buddy-agent/1.17.7, Apache-2.0, approved, #19238
-maven/mavencentral/net.bytebuddy/byte-buddy/1.17.7, Apache-2.0 AND BSD-3-Clause, approved, #19239
+maven/mavencentral/net.bytebuddy/byte-buddy-agent/1.18.17, Apache-2.0, approved, #24657
+maven/mavencentral/net.bytebuddy/byte-buddy/1.18.17, Apache-2.0 AND BSD-3-Clause, approved, #24658
 maven/mavencentral/net.bytebuddy/byte-buddy/1.18.3, Apache-2.0 AND BSD-3-Clause, approved, #24658
 maven/mavencentral/net.sf.saxon/Saxon-HE/12.5, W3C-19980720 AND MPL-2.0 AND MPL-1.0, approved, #16061
 maven/mavencentral/net.steppschuh.markdowngenerator/markdowngenerator/1.3.1.1, Apache-2.0, approved, clearlydefined
@@ -72,8 +72,7 @@ maven/mavencentral/org.junit.platform/junit-platform-launcher/6.1.3, EPL-2.0, ap
 maven/mavencentral/org.junit.platform/junit-platform-suite-api/6.1.3, EPL-2.0, approved, #28332
 maven/mavencentral/org.junit.platform/junit-platform-suite-engine/6.1.3, EPL-2.0, approved, #28325
 maven/mavencentral/org.junit/junit-bom/6.1.3, EPL-2.0, approved, #28991
-maven/mavencentral/org.mockito/mockito-core/5.24.0, (Apache-2.0 AND MIT), approved, #31422
-maven/mavencentral/org.objenesis/objenesis/3.3, Apache-2.0, approved, #19727
+maven/mavencentral/org.mockito/mockito-core/5.25.0, , restricted, clearlydefined
 maven/mavencentral/org.opentest4j/opentest4j/1.3.0, Apache-2.0, approved, #9713
 maven/mavencentral/org.ow2.asm/asm-commons/9.10.1, BSD-3-Clause, approved, #28390
 maven/mavencentral/org.ow2.asm/asm-tree/9.10.1, BSD-3-Clause, approved, #28389
